@@ -1,0 +1,17 @@
+{
+  "name": "openthumbnailbrief",
+  "version": "1.0.0",
+  "description": "OpenThumbnailBrief: Thumbnail concepts with 3-word text, layout brief HTML and Claude critique prompt. In simple words: enter title and get thumbnail concepts a designer can execute. Free open-source tool + Claude AI Video Editing ebook: earnwithskill.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "keywords": [
+    "thumbnail brief generator",
+    "youtube thumbnail text",
+    "thumbnail concepts"
+  ]
+}
